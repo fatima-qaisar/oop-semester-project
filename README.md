@@ -3,7 +3,6 @@
 [![Java](https://img.shields.io/badge/Java-ED8B00?logo=java\&logoColor=white)](https://www.java.com/)
 [![JavaFX](https://img.shields.io/badge/JavaFX-0078D7?logo=javafx\&logoColor=white)](https://openjfx.io/)
 [![OOP](https://img.shields.io/badge/Object--Oriented%20Programming-blue)](https://en.wikipedia.org/wiki/Object-oriented_programming)
-[![Status](https://img.shields.io/badge/Status-Learning%20Reference-green)](https://github.com/fatima-qaisar/docuvault)
 
 *JavaFX desktop application for managing `.txt` documents with snapshot versioning and visual diff comparison.*
 
