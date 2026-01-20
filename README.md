@@ -1,35 +1,33 @@
-# DocuVault – Text Document Version Manager
+# DocuVault – Text Document Snapshot Manager
 
-**A JavaFX-based desktop application for managing and versioning `.txt` documents.**
-Built as a **semester project for the Object-Oriented Programming (OOP) course**, DocuVault demonstrates **object-oriented programming principles**, **JavaFX UI development**, and **file-based version control**. This project is **completed and maintained as a learning reference**.
+**A JavaFX-based desktop application for managing and tracking changes in `.txt` documents.**
+Built as a **semester project for the Object-Oriented Programming (OOP) course**, DocuVault demonstrates **object-oriented programming principles**, **JavaFX UI development**, and **file-based snapshot management**. This project is **completed and maintained as a learning reference**.
 
 ---
 
 ## 🔹 Project Overview
 
-DocuVault is a **snapshot-based version control system** for plain text files. It allows users to **safely track changes** in their documents, maintain a **full version history**, and easily revert to previous versions.
+DocuVault allows users to manage plain text documents by creating **full snapshots** whenever a document is saved. Users can browse previous snapshots, compare differences visually, and revert to earlier states.
 
-Key functionalities of the application:
+Key functionalities:
 
-* Automatically creates a **full snapshot** of a document whenever it is saved.
-* Allows users to **view all saved versions** of a document in chronological order.
-* Enables opening and reviewing older versions without modifying the current document.
-* Provides a **visual diff** highlighting changes: added text in green, deleted text in red.
-* Supports **file-based storage per user**, keeping documents and versions organized separately.
-
-This project demonstrates how OOP concepts can be applied to build a **functional desktop application** with a clear UI and practical version control features.
+* Automatic snapshot creation on every save
+* View all saved snapshots of a document
+* Open and review older snapshots without modifying the current version
+* Visual diff highlighting added (green) and deleted (red) text
+* User-specific file storage for documents and snapshots
 
 ---
 
 ## 🔹 Key Features
 
-* **User Authentication:** File-based sign-up and login; each user has their own workspace.
-* **Document Management:** Add new `.txt` files, edit them, and save changes.
-* **Automatic Snapshot Creation:** Every save generates a new full version of the document.
-* **View Version History:** See all snapshots of a document and open previous versions.
-* **Revert Documents:** Restore any previous version as the current document; a new version is automatically created to preserve history.
-* **Visual Diff Comparison:** Easily identify added and deleted content between versions.
-* **Organized Storage:** All data (users, documents, and versions) is stored in the `data/` directory.
+* **User Authentication:** File-based sign-up and login for individual users
+* **Document Management:** Add, edit, and save `.txt` documents
+* **Snapshot Creation:** Every save generates a full snapshot
+* **Snapshot History:** Browse and open previous snapshots
+* **Revert Documents:** Restore any snapshot as the current document
+* **Visual Diff:** Highlight added and deleted content between snapshots
+* **Organized Storage:** All files stored in the `data/` directory
 
 ---
 
@@ -38,53 +36,38 @@ This project demonstrates how OOP concepts can be applied to build a **functiona
 * **Language:** Java
 * **UI Framework:** JavaFX
 * **Persistence:** File-based storage (`data/` directory)
-* **Versioning:** Full snapshot per save (no incremental tracking)
-* **Comparison Logic:** Line/word-based diff using **Longest Common Subsequence (LCS)**
-* **User Separation:** Each user has their own folder for documents and versions
+* **Versioning:** Full snapshot per save
+* **Comparison Logic:** Line/word-based diff using Longest Common Subsequence (LCS)
+* **User Separation:** Each user has a separate folder for documents and snapshots
 
 ---
 
 ## 🔹 Project Structure
 
-* `Main.java` – JavaFX GUI with login, editor, and version history screens
-* `VersionManager.java` – Handles snapshot creation, version storage, and retrieval
-* `UserManager.java` – Manages file-based user authentication and registration
-* `DiffUtil.java` – Generates colored text for diff comparison (added/deleted lines)
-* `data/` – Runtime-generated folder storing user accounts, documents, and snapshots
-
----
-
-## 🔹 Project Screenshot
-
-**Login Screen**
-![Login Screen](path/to/login-screenshot.png)
-
-**Editor & File Explorer**
-![Editor Screen](path/to/editor-screenshot.png)
-
-**Version History & Diff Comparison**
-![History & Diff](path/to/history-diff-screenshot.png)
-
+* `Main.java` – JavaFX GUI with login, editor, and snapshot screens
+* `VersionManager.java` – Handles snapshot creation and retrieval
+* `UserManager.java` – Manages file-based user authentication
+* `DiffUtil.java` – Generates colored text for diff comparison
+* `data/` – Runtime-generated folder storing users, documents, and snapshots
 
 ---
 
 ## 🔹 Limitations
 
-* Supports only `.txt` files
+* Supports **only `.txt` files**
 * No branching, merging, or collaborative editing
-* Simple, tightly-coupled architecture designed for learning
+* Login system is file-based and stores passwords in plain text
+* Simple architecture designed for learning purposes
 * Not intended for production use
 
 ---
 
 ## 🔹 Learning Outcomes
 
-This project allowed me to practice and demonstrate:
-
-* Object-Oriented Programming principles (encapsulation, modularity, class design)
-* JavaFX UI development (layouts, controls, event handling)
-* File handling, persistence, and directory management in Java
-* Snapshot-based versioning and visual diff comparison
+* Object-Oriented Programming principles (modularity, encapsulation, class design)
+* JavaFX UI development (layouts, controls, events)
+* File handling, persistence, and directory management
+* Snapshot-based document tracking and visual diff comparison
 * Building a **complete, functional desktop application** from scratch
 
 ---
@@ -94,11 +77,11 @@ This project allowed me to practice and demonstrate:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/fatima-qaisar/simple-text-document-versioning.git
+   git clone https://github.com/fatima-qaisar/simple-document-snapshot-manager.git
    ```
-2. Open the project in a Java IDE (with JavaFX support)
+2. Open the project in a Java IDE with JavaFX support
 3. Run `Main.java` to start the application
-4. Sign up or log in, add a `.txt` document, edit it, **view version history**, compare changes, or revert to previous versions
+4. Sign up or log in, add a `.txt` document, edit it, browse snapshots, compare changes, or revert to previous versions
 
 ---
 
@@ -107,5 +90,3 @@ This project allowed me to practice and demonstrate:
 ✔ Completed
 📌 Maintained as a **learning reference**
 🚫 Not actively developed further
-
----
