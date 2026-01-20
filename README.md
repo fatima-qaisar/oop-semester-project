@@ -67,7 +67,6 @@ Replace the placeholders with your actual screenshots:
 **Version History & Diff Comparison**
 ![History & Diff](path/to/history-diff-screenshot.png)
 
-> Tip: Store screenshots in a `screenshots/` folder for neat organization.
 
 ---
 
@@ -97,7 +96,7 @@ This project allowed me to practice and demonstrate:
 1. Clone the repository:
 
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/fatima-qaisar/simple-text-document-versioning.git
    ```
 2. Open the project in a Java IDE (with JavaFX support)
 3. Run `Main.java` to start the application
@@ -110,3 +109,5 @@ This project allowed me to practice and demonstrate:
 ✔ Completed
 📌 Maintained as a **learning reference**
 🚫 Not actively developed further
+
+---
