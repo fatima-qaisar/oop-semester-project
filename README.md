@@ -109,7 +109,9 @@ git clone https://github.com/fatima-qaisar/docuvault.git
 ## 🔹 Project Status
 
 ![Status](https://img.shields.io/badge/Status-Completed-green)
+
 📌 Maintained as a **learning reference**
+
 🚫 Not actively developed further
 
 
