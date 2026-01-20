@@ -56,8 +56,6 @@ This project demonstrates how OOP concepts can be applied to build a **functiona
 
 ## 🔹 Project Screenshot
 
-Replace the placeholders with your actual screenshots:
-
 **Login Screen**
 ![Login Screen](path/to/login-screenshot.png)
 
