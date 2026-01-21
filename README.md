@@ -3,69 +3,73 @@
 [![Java](https://img.shields.io/badge/Java-ED8B00?logo=java\&logoColor=white)](https://www.java.com/)
 [![JavaFX](https://img.shields.io/badge/JavaFX-0078D7?logo=javafx\&logoColor=white)](https://openjfx.io/)
 [![OOP](https://img.shields.io/badge/Object--Oriented%20Programming-blue)](https://en.wikipedia.org/wiki/Object-oriented_programming)
+![Status](https://img.shields.io/badge/Status-Completed-green)
 
-*JavaFX desktop application for managing `.txt` documents with snapshot versioning and visual diff comparison.*
+A **JavaFX desktop application** for managing `.txt` documents using **snapshot-based versioning** and **visual diff comparison**.
 
-**DocuVault** is a **JavaFX-based desktop application** developed as a **semester project for the Object-Oriented Programming (OOP) course**. It demonstrates **object-oriented programming principles**, **JavaFX UI development**, and **file-based snapshot management**. This project is **completed and maintained as a learning reference**, showcasing how to build a functional desktop application from scratch.
-
----
-
-## 🔹 Project Overview
-
-DocuVault allows users to manage plain text documents by creating **full snapshots** whenever a document is saved. Users can **browse snapshot history**, **compare changes visually**, and **revert to previous snapshots** with ease.
-
-Key functionalities include:
-
-* Automatic snapshot creation for every save
-* Viewing all snapshots of a document in chronological order
-* Opening and reviewing older snapshots without altering the current version
-* Visual diff highlighting: **green** for added text, **red** for deleted text
-* User-specific file storage for documents and snapshots
+**DocuVault** was developed as a **semester project for the Object-Oriented Programming (OOP) course**. The goal of the project is to demonstrate how core ideas behind version control systems—such as version history, comparison, and rollback—can be implemented in a simplified desktop environment using Java and JavaFX.
 
 ---
 
-## 🔹 Key Features
+## 🔹 Overview
 
-* **User Authentication:** File-based sign-up and login for individual users
-* **Document Management:** Add, edit, and save `.txt` documents
-* **Snapshot Creation:** Every save generates a full snapshot automatically
-* **Snapshot History:** Browse and open previous snapshots
-* **Revert Documents:** Restore any snapshot as the current version, creating a new snapshot to preserve history
-* **Visual Diff:** Highlight added and deleted content between snapshots
-* **Organized Storage:** All files stored under the `data/` directory per user
+DocuVault allows users to create and manage plain text documents while automatically preserving their history. Every save operation generates a **full snapshot**, enabling users to review past versions, compare changes visually, and restore earlier states without losing history.
+
+The application focuses on **clarity, correctness, and learning-oriented design** rather than production-scale optimization.
 
 ---
 
-## 🔹 Technical Details
+## 🔹 Features
+
+* File-based user sign-up and login
+* Create, edit, and save `.txt` documents
+* Automatic snapshot creation on every save
+* Chronological snapshot history per document
+* Open older snapshots without modifying the current version
+* Restore any snapshot as the active version
+* Visual diff comparison:
+
+  * **Green** highlights added text
+  * **Red** highlights removed text
+* User-specific storage for documents and snapshots
+
+---
+
+## 🔹 Technical Overview
 
 * **Language:** Java
 * **UI Framework:** JavaFX
-* **Persistence:** File-based storage (`data/` directory)
-* **Snapshots:** Full snapshot per save (no incremental tracking)
-* **Comparison Logic:** Line/word-based diff using **Longest Common Subsequence (LCS)**
-* **User Separation:** Each user has a dedicated folder for documents and snapshots
+* **Storage:** File-based persistence
+* **Snapshot Strategy:** Full snapshot per save
+* **Diff Algorithm:** Longest Common Subsequence (LCS)
+* **User Isolation:** Separate directories per user
+
+All runtime data is stored under the `data/` directory.
 
 ---
 
 ## 🔹 Project Structure
 
-* `Main.java` – JavaFX GUI with login, editor, and snapshot browsing screens
-* `VersionManager.java` – Handles snapshot creation, version storage, and retrieval
-* `UserManager.java` – Manages file-based user authentication and registration
-* `DiffUtil.java` – Generates colored text for diff comparison
-* `data/` – Runtime-generated folder storing users, documents, and snapshots
+* `Main.java` – JavaFX application entry point and UI flow
+* `UserManager.java` – Handles user registration and login
+* `VersionManager.java` – Manages document snapshots and restoration
+* `DiffUtil.java` – Computes and formats visual text differences
+* `data/` – Generated at runtime to store users, documents, and snapshots
 
 ---
 
-## 🔹 Project Screenshots
+## 🔹 Screenshots
 
-**Login Screen**
+### Login Screen
+
 ![Login](screenshots/login.png)
 
-**Editor & Snapshot Browser**
+### Editor & Snapshot Browser
+
 ![Editor](screenshots/editor.png)
 
-**Snapshot Comparison (Diff View)**
+### Snapshot Comparison (Diff View)
+
 ![Diff](screenshots/diff.png)
 
 ---
@@ -74,21 +78,21 @@ Key functionalities include:
 
 * Supports **only `.txt` files**
 * No branching, merging, or collaborative editing
-* File-based login system with passwords stored in plain text
-* Simple architecture designed for learning purposes
-* Not intended for production use
+* Passwords are stored in plain text
+  *(kept intentionally simple for academic purposes; not suitable for real-world use)*
+* Designed for learning, not production deployment
 
 ---
 
 ## 🔹 Learning Outcomes
 
-By building this project, I practiced and demonstrated:
+This project helped reinforce:
 
-* Object-Oriented Programming principles (modularity, encapsulation, class design)
-* JavaFX UI development (layouts, controls, events)
-* File handling, persistence, and directory management in Java
-* Snapshot-based document tracking and visual diff comparison
-* Building a **complete, functional desktop application** from scratch
+* Object-Oriented Programming concepts and class design
+* JavaFX-based desktop UI development
+* File handling and persistence in Java
+* Snapshot-based version tracking
+* Implementing visual diff comparison using algorithms
 
 ---
 
@@ -101,17 +105,15 @@ git clone https://github.com/fatima-qaisar/docuvault.git
 ```
 
 2. Open the project in a Java IDE with **JavaFX support**
-3. Run `Main.java` to start the application
-4. Sign up or log in, add a `.txt` document, edit it, browse snapshots, compare changes, or revert to a previous snapshot
+3. Run `Main.java`
+4. Sign up or log in, create a `.txt` document, edit it, browse snapshots, compare versions, or restore earlier states
 
 ---
 
-## 🔹 Project Status
+📌 **Project Status:** Completed
+📚 Maintained as a **learning reference**
+🚫 Not under active development
 
-![Status](https://img.shields.io/badge/Status-Completed-green)
-
-📌 Maintained as a **learning reference**
-
-🚫 Not actively developed further
+---
 
 
