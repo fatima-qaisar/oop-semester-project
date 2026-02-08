@@ -15,8 +15,6 @@ A **JavaFX desktop application** for managing `.txt` documents using **snapshot-
 
 DocuVault allows users to create and manage plain text documents while automatically preserving their history. Every save operation generates a **full snapshot**, enabling users to review past versions, compare changes visually, and restore earlier states without losing history.
 
-The application focuses on **clarity, correctness, and learning-oriented design** rather than production-scale optimization.
-
 ---
 
 ## 🔹 Features
@@ -77,9 +75,8 @@ All runtime data is stored under the `data/` directory.
 ## 🔹 Limitations
 
 * Supports **only `.txt` files**
-* No branching, merging, or collaborative editing
 * Passwords are stored in plain text
-  *(kept intentionally simple for academic purposes; not suitable for real-world use)*
+  *(kept intentionally simple for academic purposes)*
 * Designed for learning, not production deployment
 
 ---
