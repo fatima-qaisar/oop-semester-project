@@ -1,4 +1,4 @@
-# DocuVault – Text Document Snapshot Manager
+# Text Document Snapshot Manager
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?logo=java\&logoColor=white)](https://www.java.com/)
 [![JavaFX](https://img.shields.io/badge/JavaFX-0078D7?logo=javafx\&logoColor=white)](https://openjfx.io/)
